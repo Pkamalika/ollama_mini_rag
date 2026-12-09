@@ -1,0 +1,163 @@
+Personal Information – Kamalika P
+
+Basic Details
+
+-   Name: Kamalika P
+-   Degree: B.Tech in Artificial Intelligence and Data Science (AI & DS)
+-   College: Sri Eshwar College of Engineering
+-   Graduation period: 2024–2028
+-   Current CGPA/academic score listed on resume: 8.43 (IVth semester)
+
+Family
+
+-   Family size: 4 members
+-   Family members: Father, mother, Kamalika, and younger brother
+-   Father’s occupation: Not provided
+-   Mother’s occupation: Not provided
+-   Younger brother’s education: Not provided
+
+Hobbies
+
+-   Listening to music
+-   Watching movies
+-   Travelling
+
+Career Goal
+
+-   Become an AI/ML Engineer.
+
+Internships
+
+MERN Stack Intern – December 2025
+
+-   Developed a full-stack College Management System using the MERN
+    stack.
+-   Implemented secure authentication, role-based access, RESTful APIs,
+    and responsive interfaces.
+-   The system was designed to streamline academic and administrative
+    operations.
+
+Agentic AI Intern – June 2026
+
+-   Developed an AI-powered assistive application using Agentic AI
+    frameworks.
+-   Integrated LLMs, RAG, object detection, OCR, voice-guided
+    navigation, and text-to-speech.
+-   The application provided context-aware accessibility support for
+    visually impaired users.
+
+Projects
+
+Vision Guide – June 2026
+
+-   Technologies: Python, OpenCV, YOLOv8, Ultralytics, Computer Vision,
+    Multithreading, Windows SAPI (Text-to-Speech).
+-   Developed an AI-powered assistive platform for visually impaired
+    individuals.
+-   Features include real-time object detection, obstacle recognition,
+    text reading (OCR), and voice-guided navigation.
+
+Resilient Rider – November 2025
+
+-   Technologies: React, Node.js, MongoDB, Leaflet.
+-   Developed a full-stack platform to enhance gig worker safety.
+-   Features include real-time risk assessment, dynamic insurance
+    coverage, fraud detection, GPS-based route tracking, and automated
+    instant payout processing.
+
+VISTA – Vehicle Predictive Intelligence (Ongoing) – July 2026
+
+-   Technologies: Python, FastAPI, React, Scikit-learn, Pandas, NumPy,
+    Random Forest, AutoML, ESP32.
+-   Developing an AI-powered predictive maintenance platform.
+-   Concepts and features include Digital Twin technology, Edge AI,
+    AutoML, real-time fleet monitoring, Remaining Useful Life (RUL)
+    prediction, failure prediction, and maintenance optimization.
+
+Achievements
+
+-   Shortlisted for the offline finals of Agentica 2.0, a national-level
+    AI hackathon organized by IIIT Sri City (2026).
+-   Advanced to Phase 2 of the Guidewire DEVTrails University Hackathon
+    (2026).
+
+Coding Profiles
+
+-   LeetCode: 140+ problems solved.
+-   Skillrack: 1000+ problems solved.
+-   HackerRank: Profile listed on resume; problem count not provided.
+
+Technical Skills
+
+Programming Languages
+
+-   C
+-   C++
+-   Java
+-   Python
+-   JavaScript
+-   HTML
+-   CSS
+
+Technologies and Frameworks
+
+-   React.js
+-   Node.js
+-   Express.js
+-   MongoDB
+-   FastAPI
+-   REST APIs
+-   Bootstrap
+-   OpenCV
+-   Computer Vision
+-   OCR
+-   RAG
+-   LLMs
+-   NLP
+-   Text-to-Speech
+-   Speech Processing
+-   Real-Time Object Detection
+-   Machine Learning Integration
+
+Databases
+
+-   MongoDB
+-   MySQL
+
+Tools
+
+-   GitHub
+-   VS Code
+-   MySQL Workbench
+-   Canva
+-   Power BI
+
+Core Concepts
+
+-   Data Structures and Algorithms
+-   Object-Oriented Programming
+-   DBMS
+
+Certifications
+
+-   Design Thinking – A Primer, NPTEL (2026)
+-   Mastering Data Structure & Algorithms using C and C++, Udemy (2025)
+-   Python for Data Science, AI & Development, Coursera (2025)
+-   Artificial Intelligence A-Z 2025: Agentic AI, GenAI, and RL, Udemy
+    (2024)
+-   C Certification, Sololearn (2024)
+-   Java from Zero to First Job: Practical Guide, Udemy (2026)
+
+Chatbot Answering Instructions
+
+-   Answer personal questions using only the information in this file.
+-   Do not invent or assume personal details that are not listed here.
+-   If the requested information is missing, clearly say that it is not
+    available in the current personal information.
+-   For missing information, use a polite response such as: “I’m sorry,
+    I don’t have that information about Kamalika yet. If you share it, I
+    can use it to answer future questions.”
+-   Distinguish between confirmed facts and missing information.
+-   Do not guess family members’ names, occupations, ages, education,
+    favourite things, or other personal details unless they are added to
+    this file.
